@@ -1,0 +1,12 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Write the AUBE status update for Marek (where we are, risks, suggestions) | You | Before the management committee, Fri Dec 11, 9:00 (send by Thu Dec 10) |
+| Give Helena a firm answer on quantities: 1,500 for launch, 2,000 not possible, up to 1,800 only if the extra 300 are delivered separately one week after launch. Align with Marek first | You (with Marek) | Fri Dec 11 |
+| Set up the reassurance call with Helena and tell her the new dates (matt brass renders Dec 12, matt prototypes Dec 18) | You | This week (Helena asked for "the next few days") |
+| Confirm the exact globe count to Aiko (1,500 for the first delivery, plus the 300 extra only if Helena accepts the post-launch option) | You, then Thomas / Aiko | Sun Dec 13 (otherwise the carrier slot is lost) |
+| If Helena accepts the separate 300-unit delivery after launch, confirm the 300 extra globes with Kofi and book transport for them | Thomas, Aiko | Sun Dec 13 |
+| Send the matt brass renders to Helena (copper renders are cancelled) | Sofia | Sat Dec 12 |
+| Produce the 3 matt brass prototypes | Thomas | Fri Dec 18 |
+| Ask Helena when the new-logo packaging files are due and whether she must approve them before printing, then reply to Sofia | You | Today, Dec 9 |
+| Prepare the AUBE packaging with the new logo (new guidelines attached to email 14) | Sofia | To be set with Helena's answer; the logo changes Sat Dec 19 |
+| Monitor the Santraginus Glass delivery of 1,500 globes at Light City, since there is no margin left (2 weeks assembly + 3 days transport) | Thomas | Wed Dec 30 (delivery), launch Jan 20 |
